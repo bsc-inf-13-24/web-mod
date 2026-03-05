@@ -1,2 +1,11 @@
-bsc-inf-13-24
-kondwani
+* commit af23bb30dbc956420048c36e3c901ec17b350de5
+| Author: bsc-inf-13-24 <bsc-inf-13-24@unima.ac>
+| Date:   Fri Mar 6 00:07:35 2026 +0200
+| 
+|     2nd commit
+| 
+* commit 748db44eb16ac43038c4047c82f87c8c46742843
+  Author: bsc-inf-13-24 <bsc-inf-13-24@unima.ac>
+  Date:   Thu Mar 5 23:04:07 2026 +0200
+  
+      1st commit
